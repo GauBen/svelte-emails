@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Header from "$lib/Header.svelte";
+  import Header from "#lib/Header.svelte";
   import { greet } from "./dep.js";
 
   const { name }: { name: string } = $props();

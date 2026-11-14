@@ -106,7 +106,7 @@ Our setup will be in two parts:
 
 ## The dev server
 
-[SvelteKit](https://kit.svelte.dev) offers a fantastic developer experience to work with Svelte and was just released as stable, so it is a no-brainer to use it.
+[SvelteKit](https://kit.svelte.dev) offers a fantastic developer experience to work with Svelte and was just released as stable _(originally written in 2022, svelte-emails now works on SvelteKit 3)_, so it is a no-brainer to use it.
 
 You can clone the whole experiment [from GitHub](https://github.com/GauBen/svelte-emails). We will go through the most interesting parts in the rest of the article.
 
@@ -166,7 +166,7 @@ You will find a complete SvelteKit project in [`packages/svelte-emails`](https:/
 
       ```svelte
       <script lang="ts">
-        import Header from "$lib/Header.svelte";
+        import Header from "#lib/Header.svelte";
 
         const { name }: { name: string } = $props();
       </script>

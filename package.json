@@ -9,10 +9,10 @@
     "dev": "yarn workspace svelte-emails dev"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "prettier": "^3.9.6",
+    "@types/node": "^26.6.6",
+    "prettier": "^3.10.1",
     "prettier-plugin-svelte": "^4.1.1",
-    "svelte": "^5.56.7"
+    "svelte": "^5.57.3"
   },
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.18.1"
 }
